@@ -16,11 +16,14 @@ export default function Home() {
   };
 
   return (
-    <div className="flex items-center justify-center h-screen">
-      <div className="w-10/12 max-w-190">
+    <div className="flex items-center justify-center min-h-screen">
+      <div className="w-10/12 max-w-190 space-y-5 min-h-screen py-16 flex items-center justify-center flex-col overflow-auto">
         {qaList.map((qa) => (
-          <Question onClick={() => handleQuestionClick(qa.id)} key={qa.id}>
-            <QuestionItem isOpen={expandedId === qa.id}>
+          <Question isOpen={expandedId === qa.id} key={qa.id}>
+            <QuestionItem
+              onClick={() => handleQuestionClick(qa.id)}
+              isOpen={expandedId === qa.id}
+            >
               {qa.question}
             </QuestionItem>
             <Answer isOpen={expandedId === qa.id}>

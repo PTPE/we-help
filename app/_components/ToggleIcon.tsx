@@ -9,11 +9,15 @@ export default function ToggleIcon({ isOpen }: Props) {
         xmlns="http://www.w3.org/2000/svg"
         width="24"
         height="24"
-        viewBox="0 0 24 24"
+        viewBox="0 0 48 48"
       >
         <path
-          fill="currentColor"
-          d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10S17.523 2 12 2m5 11h-4v4h-2v-4H7v-2h4V7h2v4h4z"
+          fill="none"
+          stroke="currentColor"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth="4"
+          d="M36 18L24 30L12 18"
         />
       </svg>
     );
@@ -26,8 +30,11 @@ export default function ToggleIcon({ isOpen }: Props) {
       viewBox="0 0 24 24"
     >
       <path
-        fill="currentColor"
-        d="M4 12a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1"
+        fill="none"
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeWidth="2"
+        d="M17 17L7 7m10 0L7 17"
       />
     </svg>
   );

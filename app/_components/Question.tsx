@@ -2,12 +2,14 @@ import React from "react";
 
 type Props = {
   children: React.ReactNode;
-  onClick?: () => void;
+  isOpen: boolean;
 };
 
-export default function Question({ children, onClick }: Props) {
+export default function Question({ children, isOpen }: Props) {
   return (
-    <div onClick={onClick} className="w-full border-y px-4 py-2 ">
+    <div
+      className={`w-full rounded-lg ${isOpen ? "bg-zinc-800" : "bg-zinc-900 hover:bg-zinc-800"}`}
+    >
       {children}
     </div>
   );
