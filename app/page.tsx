@@ -7,7 +7,7 @@ import QuestionItem from "./_components/QuestionItem";
 import qaList from "./_data/qa.json";
 
 export default function Home() {
-  const [expandedId, setExpandedId] = useState(-1);
+  const [expandedId, setExpandedId] = useState(1);
 
   const handleQuestionClick = (id: number) => {
     if (id === expandedId) {
