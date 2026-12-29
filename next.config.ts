@@ -5,8 +5,6 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
@@ -15,6 +13,8 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  output: "export",
+  basePath: process.env.NODE_ENV === "production" ? "/we-help" : "",
 };
 
 export default nextConfig;
