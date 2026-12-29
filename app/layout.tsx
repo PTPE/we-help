@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "WeHelp 申請 - 李宇婕",
+  title: "WeHelp 申請",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
